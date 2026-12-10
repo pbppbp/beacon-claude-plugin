@@ -1,7 +1,7 @@
 {
   "name": "beacon-by-hrmorning",
-  "displayName": "Beacon",
-  "version": "0.1.0",
+  "displayName": "Beacon by HRMorning",
+  "version": "0.1.1",
   "description": "HR workflows in Claude over Beacon by HRMorning's connector: state-by-state employment rules, policies from Beacon's reviewed templates, upcoming compliance deadlines, HRMorning guidance and recertification credit, each with its sources attached.",
   "author": {
     "name": "HRMorning",
