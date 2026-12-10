@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "beacon": {
+      "type": "http",
+      "url": "https://beacon.hrmorning.com/api/mcp",
+      "headers": {
+        "X-Beacon-Plugin": "beacon-by-hrmorning@0.1.0"
+      }
+    }
+  }
+}

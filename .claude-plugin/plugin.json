@@ -1,0 +1,18 @@
+{
+  "name": "beacon-by-hrmorning",
+  "displayName": "Beacon",
+  "version": "0.1.0",
+  "description": "HR workflows in Claude over Beacon by HRMorning's connector: state-by-state employment rules, policies from Beacon's reviewed templates, upcoming compliance deadlines, HRMorning guidance and recertification credit, each with its sources attached.",
+  "author": {
+    "name": "HRMorning",
+    "url": "https://beacon.hrmorning.com"
+  },
+  "homepage": "https://beacon.hrmorning.com/claude",
+  "repository": "https://github.com/pbppbp/beacon-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["hr", "employment-law", "compliance", "policy", "hrmorning"],
+  "documentationUrl": "https://beacon.hrmorning.com/claude",
+  "supportUrl": "https://beacon.hrmorning.com/contact",
+  "privacyPolicyUrl": "https://beacon.hrmorning.com/privacy",
+  "termsOfServiceUrl": "https://beacon.hrmorning.com/terms"
+}
