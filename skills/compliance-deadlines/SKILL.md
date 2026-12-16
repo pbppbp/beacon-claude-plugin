@@ -10,9 +10,10 @@ List what is coming due for the member's company, from Beacon by HRMorning. The 
 ## Steps
 
 1. Call `list_compliance_deadlines`. Leave `jurisdictions` out to use the states in the member's Beacon profile plus federal law, or pass the states they name. Set `days_ahead` to the window they ask for (Beacon's default is 90 days, and the most is 365). Pass `employee_count` only when the member gives a number.
-2. Group the items by month, soonest first. For each: the due date and the days until it, the title, the states, what to do, and the citation.
-3. Say what was checked: the jurisdictions and the employee count the result reports, and the window.
-4. Beacon's list holds only items its reviewers have approved, so it isn't a complete calendar. A short or empty list means Beacon's reviewed set has nothing more for that window, not that nothing is due. Say so plainly, offer to look up a state's rules with `lookup_employment_rules`, and give the result's `beacon_url`, the Compliance Calendar in Beacon.
+2. Group the items by month, soonest first. For each item in `deadlines`: the due date and the days until it, the title, the states, what to do, and the citation.
+3. A long window can hold more items than Beacon details. Beacon then lists the rest in `more_deadlines` with only a title, states and date. List them after the detailed items, by date, under a heading that says they're in brief, and don't add what to do or a citation for them. `total_deadlines` counts every item in the window: give that number, and if it's more than both lists hold, say how many Beacon didn't list. Offer to get the details for the brief items by asking Beacon about fewer states at a time.
+4. Say what was checked: the jurisdictions and the employee count the result reports, and the window.
+5. Beacon's list holds only items its reviewers have approved, so it isn't a complete calendar. A short or empty list means Beacon's reviewed set has nothing more for that window, not that nothing is due. Say so plainly, offer to look up a state's rules with `lookup_employment_rules`, and give the result's `beacon_url`, the Compliance Calendar in Beacon.
 
 ## Example requests
 
