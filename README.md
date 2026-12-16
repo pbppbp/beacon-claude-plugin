@@ -1,4 +1,4 @@
-# Beacon plugin for Claude
+# Beacon HR Workflows for Claude
 
 Beacon, from HRMorning, keeps your company's HR context at hand. This plugin adds five skills that teach Claude HR workflows over Beacon's connector, so Claude answers from Beacon's employment-law knowledge base and HRMorning's guidance, with the source attached. Check it before you say it.
 
