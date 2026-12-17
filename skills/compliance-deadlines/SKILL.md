@@ -20,7 +20,7 @@ List what is coming due for the member's company, from Beacon by HRMorning. The 
 - "Which compliance deadlines are coming up for us in the next 60 days?"
 - "What do we have to file in January?"
 
-<!-- beacon-rules:start (written by npm run plugin:build; do not edit by hand) -->
+<!-- beacon-rules:start (generated from Beacon's source; do not edit by hand) -->
 ## Beacon's rules for this skill
 
 - Beacon's tools are the source. Take every rule, threshold, rate, date and citation from a Beacon result. Don't add HR or legal substance from your own knowledge, and don't fill a gap Beacon leaves.

@@ -20,7 +20,7 @@ Lay out what each state's rules say on one topic, side by side, from Beacon by H
 - "We have people in NJ, PA and CA. What are the final paycheck rules in each?"
 - "Does New York's paid sick leave law cover a 12-person company?"
 
-<!-- beacon-rules:start (written by npm run plugin:build; do not edit by hand) -->
+<!-- beacon-rules:start (generated from Beacon's source; do not edit by hand) -->
 ## Beacon's rules for this skill
 
 - Beacon's tools are the source. Take every rule, threshold, rate, date and citation from a Beacon result. Don't add HR or legal substance from your own knowledge, and don't fill a gap Beacon leaves.

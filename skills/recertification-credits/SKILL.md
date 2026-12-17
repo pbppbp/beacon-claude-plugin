@@ -21,7 +21,7 @@ Show the SHRM and HRCI credit the member earned in HRMorning's paid workshops in
 - "Which SHRM credits can I claim from HRMorning workshops?"
 - "What are my HRCI activity IDs?"
 
-<!-- beacon-rules:start (written by npm run plugin:build; do not edit by hand) -->
+<!-- beacon-rules:start (generated from Beacon's source; do not edit by hand) -->
 ## Beacon's rules for this skill
 
 - Beacon's tools are the source. Take every rule, threshold, rate, date and citation from a Beacon result. Don't add HR or legal substance from your own knowledge, and don't fill a gap Beacon leaves.

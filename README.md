@@ -46,6 +46,6 @@ Copyright 2026 ForgeIntent LLC. This plugin's files are licensed under the Apach
 
 This repository is published from Beacon's own source, so changes are made there. Please send questions and suggestions to beacon@hrmorning.com.
 
-<!-- beacon-disclaimer:start (written by npm run plugin:build; do not edit by hand) -->
+<!-- beacon-disclaimer:start (generated from Beacon's source; do not edit by hand) -->
 Beacon is an informational HR guidance tool, not a lawyer and not a legal-advice service. For your specific situation, consult a qualified employment attorney.
 <!-- beacon-disclaimer:end -->
