@@ -10,7 +10,7 @@ Beacon, from HRMorning, keeps your company's HR context at hand. This plugin add
 | `policy-from-template` | Drafts a policy from Beacon's reviewed templates, in your state's version and sized to your company, or compares your own policy with Beacon's template | "Draft a remote work policy for our 40-person company in Colorado." |
 | `compliance-deadlines` | Lists the filings, notices and new rules coming due for your states, with what to do and the authority for each | "Which compliance deadlines are coming up for us in the next 60 days?" |
 | `find-hr-guidance` | Finds HRMorning articles, case summaries, guides and webinars, or gets Beacon's answer with its sources | "Find HRMorning articles about pay transparency laws." |
-| `recertification-credits` | Lists the SHRM and HRCI credit you earned in HRMorning's workshops in Beacon, with each activity ID and how to claim it | "Which SHRM credits can I claim from HRMorning workshops?" |
+| `recertification-credits` | Lists the SHRM and HRCI credit you earned in HRMorning's workshops in Beacon, with each activity ID and how to claim it, and your progress this cycle toward the certification on your Beacon profile | "Which SHRM credits can I claim from HRMorning workshops?" |
 
 ## What you need
 

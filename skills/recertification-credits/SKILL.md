@@ -1,25 +1,28 @@
 ---
 name: recertification-credits
-description: List the SHRM and HRCI recertification credit a member earned in HRMorning's workshops in Beacon, with each activity ID and how to claim it. Use when someone asks about PDCs, recertification credit, activity IDs or workshop certificates.
+description: List the SHRM and HRCI recertification credit a member earned in HRMorning's workshops in Beacon, with each activity ID and how to claim it, and their progress this cycle toward the certification on their Beacon profile. Use when someone asks about PDCs, recertification credit, their recertification progress, activity IDs or workshop certificates.
 ---
 
 # Recertification credits
 
-Show the SHRM and HRCI credit the member earned in HRMorning's paid workshops in Beacon, and how to claim it. The member is the person you're helping, signed in to Beacon.
+Show the SHRM and HRCI credit the member earned in HRMorning's paid workshops in Beacon, how to claim it, and their progress this cycle toward each certification they added to their Beacon profile. The member is the person you're helping, signed in to Beacon.
 
 ## Steps
 
 1. Call `list_recertification_credits`. Set `body` to `shrm` or `hrci` when the member asks about one of them.
 2. Show a row per workshop: its title, the date, whether they attended live or watched the recording, each body's activity ID and credit hours, and the link to their certificate.
-3. Total the hours for each body.
+3. Total the hours for each body. That total covers only the workshops listed; it isn't their progress.
 4. Say how to claim it, as the result says: the member enters each activity ID in SHRM's or HRCI's own portal. Beacon doesn't report credit to either body.
-5. Never say SHRM or HRCI has accepted or approved a credit. That is theirs to decide.
-6. An empty list means Beacon has no completed paid HRMorning workshop for this member. Say that, and give the result's `profile_url`.
+5. When the result has `progress`, give each certification's summary as Beacon wrote it, then its breakdown (what Beacon verified and what the member added) and any note on the minimums HRCI asks for within the total. Use Beacon's figures only. Don't subtract to say what's left, and don't say the member is on track or will recertify: the count can miss credit from before the dates it counted, and SHRM or HRCI decides what counts.
+6. With progress, say that it counts what the member added to their own log, which Beacon hasn't checked, and that SHRM and HRCI remain the system of record.
+7. Never say SHRM or HRCI has accepted or approved a credit. That is theirs to decide.
+8. An empty list means Beacon has no completed paid HRMorning workshop for this member. Say that, and give the result's `profile_url`. When `progress` is empty, say they can add their SHRM or HRCI certification on their Beacon profile to see their progress, at the same link. Never guess which certification they hold.
 
 ## Example requests
 
 - "Which SHRM credits can I claim from HRMorning workshops?"
 - "What are my HRCI activity IDs?"
+- "How many PDCs do I have toward my SHRM-CP this cycle?"
 
 <!-- beacon-rules:start (generated from Beacon's source; do not edit by hand) -->
 ## Beacon's rules for this skill
